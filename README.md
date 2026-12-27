@@ -35,12 +35,10 @@ This repository contains the analytical report and Python implementations for **
 
 ## Repository Structure
 * `report_810101502.pdf` — Complete analytical solutions, mathematical proofs, and regression analysis plots.
-* `Q4_PartA_Polynomial_Regression.ipynb` — Polynomial regression fits for degrees $d = 1, 3, 9$ on `data_A.csv` *(نام دقیق فایل نوت‌بوک بخش A را جایگزین کنید)*.
+* `Q4_PartA_Polynomial_Regression.ipynb` — Polynomial regression fits for degrees $d = 1, 3, 9$ on `data_A.csv`
 * `Q4_PartB_Ridge_Regularization.ipynb` — Bias-variance tradeoff across polynomial degrees and Ridge regularization ($\lambda$ sweep) on `data_B_train.csv` and `data_B_val.csv` 
 
 ## Tools & Libraries
 * **Language & Environment:** Python 3, Jupyter Notebook
 * **Libraries:** `NumPy`, `Pandas`, `Matplotlib`
 ```[cite: 228, 232, 233, 234, 235, 236, 237, 238, 239, 240, 242, 244, 246, 247, 248, 249, 251, 252, 254, 255, 257, 259, 261, 262, 263, 265, 266, 269, 270, 272, 275, 276, 277, 278, 279, 280, 281]
-
-فقط در بخش `Repository Structure` نام واقعی دو فایل `.ipynb` خودتان را جایگزین کنید.
